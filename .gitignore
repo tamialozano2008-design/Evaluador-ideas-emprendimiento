@@ -1,0 +1,11 @@
+# Datos y modelo entrenado (se generan localmente)
+data/*
+!data/LEEME.md
+modelo/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
