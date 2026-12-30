@@ -53,8 +53,8 @@ Apache 2.0 y la atribución al autor original. Los cambios del equipo están des
 
 ```bash
 # 1) Clonar el repositorio
-git clone https://github.com/<usuario>/<repositorio>.git
-cd <repositorio>
+git clone https://github.com/tamialozano2008-design/Evaluador-ideas-emprendimiento.git
+cd Evaluador-ideas-emprendimiento
 
 # 2) Crear y activar un entorno virtual
 python -m venv .venv
